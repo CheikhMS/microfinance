@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict yWrjTZyeny9eUGNyiSDftSBZ6LuDgxSoBtBTpThxawP6hmghnUx0GAfCLRqJl7z
+
 
 -- Dumped from database version 18.1
 -- Dumped by pg_dump version 18.1
@@ -257,5 +257,5 @@ ALTER TABLE ONLY public.accounts
 -- PostgreSQL database dump complete
 --
 
-\unrestrict yWrjTZyeny9eUGNyiSDftSBZ6LuDgxSoBtBTpThxawP6hmghnUx0GAfCLRqJl7z
+
 
